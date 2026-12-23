@@ -1,0 +1,33 @@
+name: Problem
+description: Something doesn't work.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please remove names, company details, code, passwords and keys.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - macOS
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+  - type: checkboxes
+    attributes:
+      label: Private information
+      options:
+        - label: I removed everything private from this report.
+          required: true

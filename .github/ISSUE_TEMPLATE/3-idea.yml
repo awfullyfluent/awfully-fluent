@@ -1,0 +1,20 @@
+name: Idea
+description: Something that would make the app better.
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please remove names, company details, code, passwords and keys.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you, and why?
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Private information
+      options:
+        - label: I removed everything private from this report.
+          required: true

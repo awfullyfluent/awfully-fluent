@@ -1,0 +1,31 @@
+name: Wrong correction
+description: The app corrected something that was right, or explained it badly.
+title: "Wrong correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please remove names, company details, code, passwords and keys.
+  - type: input
+    id: original
+    attributes:
+      label: What did you write?
+      description: One sentence is enough. You can change the details.
+    validations:
+      required: true
+  - type: input
+    id: correction
+    attributes:
+      label: What did the app suggest?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why do you think it is wrong?
+  - type: checkboxes
+    attributes:
+      label: Private information
+      options:
+        - label: I removed everything private from this report.
+          required: true
